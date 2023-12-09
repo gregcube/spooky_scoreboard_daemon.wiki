@@ -1,3 +1,3 @@
-Game data: /dev/mmcblk0p4
-High scores: /ta/config/game_user_data.yaml
-Fonts: /ta/assets/fonts
+Game data: /dev/mmcblk0p4<br>
+High scores and audit data: /ta/config/game_user_data.yaml<br>
+Fonts: /ta/assets/fonts<br>
